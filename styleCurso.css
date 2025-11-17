@@ -1,0 +1,403 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+  padding-top: 90px; /* Espacio para la navbar fija */
+}
+
+/* NAVBAR (sin cambios grandes, solo adaptación al fondo oscuro) */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.3rem 6%;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+  background: rgba(30, 30, 30, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.3s ease;
+}
+
+nav img {
+  width: 80px;
+  filter: invert(1);
+}
+
+.nav-links ul {
+  list-style: none;
+}
+
+.nav-links ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+.nav-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links ul li a:hover {
+  color: #e0b47a;
+}
+nav .fa{
+    display: none;}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 10%;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.hero-texto h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.hero-texto button {
+  background-color: #e0b47a;
+  color: #1e1e1e;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-texto button:hover {
+  background-color: #cfa065;
+}
+
+.hero-imagen img {
+  width: 400px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* CURSOS */
+.cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 50px 10%;
+}
+
+.curso-grande, .curso-pequeno {
+  background-color: #2b2b2b;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.curso-grande:hover, .curso-pequeno:hover {
+  transform: scale(1.02);
+}
+
+.curso-grande img,
+.curso-pequeno img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.curso-info h3,
+.curso-pequeno h3 {
+  color: #e0b47a;
+  margin-top: 10px;
+}
+
+.curso-pequeno button,
+.curso-info button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #e0b47a;
+  color: #1e1e1e;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.curso-pequeno button:hover,
+.curso-info button:hover {
+  background-color: #cfa065;
+}
+
+@media (max-width: 768px) {
+  /* NAV */
+  nav {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .nav-links {
+    display: none;
+    text-align: center;
+    width: 100%;
+  }
+
+  nav .fa {
+    display: block;
+    color: #fff;
+    font-size: 24px;
+    margin: 10px;
+    cursor: pointer;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .nav-links ul li {
+    display: block;
+    margin: 15px 0;
+  }
+
+  .nav-links.active {
+    display: block;
+    background: rgba(0, 0, 0, 0.85);
+    position: absolute;
+    top: 60px;
+    width: 100%;
+    left: 0;
+    z-index: 999;
+    padding: 20px 0;
+  }}
+
+/* CHATBOT */
+
+/* CONTENEDOR GENERAL */
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ICONO (AVATAR DEL BOT) */
+.chatbot-icon {
+  position: relative;
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: visible;
+  transition: transform 0.3s ease;
+}
+
+.chatbot-icon:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGEN DEL BOT COMO ICONO */
+.chatbot-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BURBUJA DE TEXTO */
+.chatbot-bubble {
+  position: absolute;
+  top: -40px;
+  left: -20px;
+  background: #fff3cd;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 15px;
+  border: 2px solid #ffcc80;
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Animación suave tipo flotante */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* CAJA DE CHAT */
+.chatbot-box {
+  display: none;
+  flex-direction: column;
+  width: 320px;
+  height: 420px;
+  background: #fff;
+  border: 2px solid #ffcc80;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  position: absolute;
+  bottom: 120px;
+  right: 0;
+  overflow: hidden;
+  color: #333;
+}
+
+/* CABECERA */
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffcc80;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.bot-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* CONTENIDO DEL CHAT */
+.chat-content {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  
+}
+
+/* ENTRADA DE TEXTO */
+.chat-input {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  background-color: #ffcc80;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.chat-input button:hover {
+  background-color: #f4b942;
+}
+
+/* === MODAL DE REGISTRO === */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  backdrop-filter: blur(4px);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+  text-align: center;
+  animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+  from {transform: scale(0.9); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.modal-content h2 {
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.modal-content p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.modal-content label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: white;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.modal-content input:focus {
+  border: 1px solid #fff;
+}
+
+.btn-registrar {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.btn-registrar:hover {
+  background-color: #333;
+}
+
+.close-btn {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  font-size: 24px;
+  color: #aaa;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close-btn:hover {
+  color: #fff;
+}

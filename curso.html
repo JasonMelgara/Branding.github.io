@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cursos Online</title>
+  <link rel="stylesheet" href="../css/styleCurso.css">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <section class="header">
+    <nav>
+      <a href="index.html"><img src="/img/quesito-removebg-preview.png" alt="Logo"></a> 
+      <div class="nav-links">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="/html/index.html">INICIO</a></li>
+          <li><a href="/html/nosotros.html">NOSOTROS</a></li>
+          <li><a href="/html/galeria.html">GALERÍA</a></li>
+          <li><a href="/html/blog.html">BLOG</a></li>
+          <li><a href="/html/reseñas.html">RESEÑAS</a></li>
+          <li><a href="/html/contacto.html">CONTACTO</a></li>
+          <li><a href="">CURSO</a></li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+  </section>
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <section class="hero">
+    <div class="hero-texto">
+      <h1>Aprende con<br>nuestros cursos online</h1>
+      <button>Comenzar</button>
+      <div class="modal" id="registroModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="cerrarModal()">&times;</span>
+    <h2>Registro de Usuario</h2>
+    <p>Por favor completa tus datos antes de comenzar</p>
+    <form id="formRegistro">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="apellido">Apellidos:</label>
+      <input type="text" id="apellido" name="apellido" required>
+
+      <label for="pais">País de origen:</label>
+      <input type="text" id="pais" name="pais" required>
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required>
+
+      <button type="submit" class="btn-registrar">Registrarse</button>
+    </form>
+  </div>
+</div>
+    </div>
+    <div class="hero-imagen">
+      <img src="/img/imagenPcurso.jpg" alt="Imagen principal del curso">
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE CURSOS -->
+  <section class="cursos">
+    <div class="curso-grande">
+      <img src="/img/curso1.jpg" alt="Curso principal">
+      <div class="curso-info">
+        <h3>Curso Principal</h3>
+        <p>Curso de Branding</p>
+        <button onclick="location.href='../html/cursoPrincipal.html'">Ir al curso</button>
+      </div>
+    </div>
+
+    <div class="curso-pequeno">
+      <img src="/img/curso2.jpg" alt="Curso 2">
+      <h3>Lorem proident</h3>
+      <p>Lorem non proident, sunt in culpa qui officia deserunt mollit.</p>
+      <button>Próximamente</button>
+    </div>
+
+    <div class="curso-pequeno">
+      <img src="/img/curso3.jpg" alt="Curso 3">
+      <h3>Lorem proident</h3>
+      <p>Lorem non proident, sunt in culpa qui officia deserunt mollit.</p>
+      <button>Próximamente</button>
+    </div>
+
+    <div class="curso-pequeno">
+      <img src="/img/curso4.jpg" alt="Curso 4">
+      <h3>Lorem proident</h3>
+      <p>Lorem non proident, sunt in culpa qui officia deserunt mollit.</p>
+      <button>Próximamente</button>
+    </div>
+  </section>
+
+  <!-- CHATBOT -->
+ <div class="chatbot-container">
+  <!-- Ícono flotante (avatar del bot) -->
+  <div class="chatbot-icon" onclick="toggleChat()">
+    <img src="/img/Personaje_quesito.png" alt="Chef Bot" class="chatbot-avatar">
+    <div class="chatbot-bubble">¡Hola! 👋</div>
+  </div>
+
+  <!-- Ventana del chat -->
+  <div class="chatbot-box" id="chatbox">
+    <div class="chat-header">
+      <img src="/img/Personaje_quesito.png" alt="Chef Bot" class="bot-avatar">
+      <span>Asistente Virtual</span>
+    </div>
+
+    <div class="chat-content" id="chat-content">
+      <p><strong>Bot:</strong> ¡Hola! ¿En qué puedo ayudarte hoy?</p>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+  </div>
+</div> 
+  <!-- Scripts -->
+   <script>
+  const menu = document.querySelector('.nav-links');
+  const openIcon = document.querySelector('.fa-bars');
+  const closeIcon = document.querySelector('.fa-times');
+
+  openIcon.onclick = () => {
+    menu.classList.add('active');
+  };
+
+  closeIcon.onclick = () => {
+    menu.classList.remove('active');
+  };
+</script>
+<script>
+window.addEventListener('scroll', function() {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+</script>
+  <script src="/js/chatbot.js"></script>
+  
+
+</body>
+</html>

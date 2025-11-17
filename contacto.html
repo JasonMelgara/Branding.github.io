@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+     <link rel="stylesheet" href="/css/styleContacto.css">
+<!--Fuentes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;1,700&display=swap" rel="stylesheet">
+<!--Iconos-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    
+ <section class="header">
+        <nav>
+            <a href="index.html"><img src="/img/quesito-removebg-preview.png"></a> 
+            <div class="nav-links">
+                <i class="fa fa-times" onclick="hideMenu()"></i> <!--necesita java-->
+                <ul>
+                    <li><a href="/html/index.html">INICIO</a></li>
+                    <li><a href="/html/nosotros.html">NOSOTROS</a></li>
+                    <li><a href="/html/galeria.html">GALERIA</a></li>
+                    <li><a href="/html/blog.html">BLOG</a></li>
+                    <li><a href="/html/reseñas.html">RESEÑAS</a></li>
+                    <li><a href="">CONTACTO</a></li>
+                    <li><a href="/html/curso.html">CURSO</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i> <!--necesita java tambien-->
+
+        </nav>
+    <div class="cuadro-texto">
+        <h1>Ubicación y Contacto</h1>
+            
+    </div>
+    </section>
+
+    <section class="Ubicacion">
+        <h1>Ubicación</h1>
+        <p>Cafetín y lácteos el quesito está ubicado en el corazón de Estelí - Nicaragua, en un lugar de fácil
+            acceso para que disfrutes de una experiencia gastronómica inolvidable. Ya sea que vengas en
+            auto, transporte público o caminando, nuestra ubicación es ideal para reunirte con familia y
+            amigos. A continuación, te dejamos nuestros datos para que nos encuentres sin problema.
+</p>
+<hr>
+<div class="Imagen">
+    <img src="/img/Ubicacion.png" alt="">
+</div>
+    </section>
+
+     <section class="Contacto">
+        <h1>Contacto</h1>
+        <p>En el restaurante cafetín y lácteos El Quesito, nos encanta escuchar a nuestros clientes. Ya sea
+            que quieras hacer una reserva, preguntar por nuestro menú, organizar un evento especial o
+            simplemente compartir tu experiencia, no dudes en ponerte en contacto con nosotros. Nuestro
+            equipo estará encantado de ayudarte lo antes posible.
+</p>
+<div class="redes">
+            <i class="fa fa-facebook">Cafetín y Lacteos El Quesito</i>
+            <i class="fa fa-instagram">elquesitooficial</i>
+            <i class="fa fa-mobile">2713-0547</i>
+        </div>
+<hr>
+
+    </section>
+    <!--Footer-->
+        <section class="footer">
+          <hr>
+  <h4>"EL QUESITO"</h4>
+  <hr>
+
+  <div class="footer-section footer-social">
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-youtube"></i>
+    <i class="fa fa-google-plus"></i>
+    <i class="fa fa-pinterest"></i>
+  </div>
+
+  <div class="footer-section">
+    <p><i class="fa fa-clock-o"></i> Horario de Atención: 6:30 AM - 8:00 PM</p>
+    <p><i class="fa fa-phone"></i> Llámanos al 2713-0547</p>
+  </div>
+
+  <div class="footer-section footer-contact">
+    <p><i class="fa fa-envelope"></i> info@elquesito.com</p>
+    <p><i class="fa fa-map-marker"></i> De asoganor 1 cuadra al norte, Estelí, Nicaragua.</p>
+  </div>
+
+  <div class="footer-bottom">
+    <p>COPYRIGHT © 2025 | CAFETÍN Y LÁCTEOS EL QUESITO<br>KUNTS STUDIOS</p>
+  </div>
+</section>
+<script>
+  const menu = document.querySelector('.nav-links');
+  const openIcon = document.querySelector('.fa-bars');
+  const closeIcon = document.querySelector('.fa-times');
+
+  openIcon.onclick = () => {
+    menu.classList.add('active');
+  };
+
+  closeIcon.onclick = () => {
+    menu.classList.remove('active');
+  };
+</script>
+<script>
+window.addEventListener('scroll', function() {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+<!--Fuentes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;1,700&display=swap" rel="stylesheet">
+<!--Iconos-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="img/quesito-removebg-preview.png"></a> 
+            <div class="nav-links">
+                <i class="fa fa-times" onclick="hideMenu()"></i> <!--necesita java-->
+                <ul>
+                    <li><a href="">INICIO</a></li>
+                    <li><a href="html/nosotros.html">NOSOTROS</a></li>
+                    <li><a href="html/galeria.html">GALERIA</a></li>
+                    <li><a href="html/blog.html">BLOG</a></li>
+                    <li><a href="html/reseñas.html">RESEÑAS</a></li>
+                    <li><a href="html/contacto.html">CONTACTO</a></li>
+                    <li><a href="html/curso.html">CURSO</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i> <!--necesita java tambien-->
+
+        </nav>
+    <div class="cuadro-texto">
+        <h1>Cafetín y Lácteos <br> El Quesito</h1>
+        <p>Disfruta nuestros productos lácteos artesanales y deliciosas opciones para compartir.</p>
+        <a href="html/nosotros.html" class="btn-texto">Descubre más sobre nosotros.</a>
+        
+    </div>
+
+    </section>
+
+    <!--Bienvenida-->
+    <section class="Bienvenida">
+        <h1>¡Bienvenidos a Cafetín y Lácteos El Quesito!</h1>
+        <p>Nos alegra recibirte en nuestro espacio, donde la tradición, el sabor casero y la frescura de
+nuestros productos lácteos se combinan para ofrecerte una experiencia única. Ya sea que 
+vengas por un desayuno reconfortante, un café especial o nuestros quesos artesanales, aquí
+siempre encontrarás calidad y calidez.
+</p>
+    
+<hr>
+    
+<!--Mision y Vision-->
+ <div class="row">
+            <div class="column-mision">
+                <h3>Misión</h3>
+                <p>Sobrepasar las expectativas de nuestros clientes con conceptos únicos y exclusivos de la 
+                casa, ofeciendo alimentos y bebidas de calidad. Con una excelente atención laboral, para
+                un mejor servicio.</p>
+            </div>
+             <div class="column-vision">
+                <h3>Visión</h3>
+                <p>Posicionarnos y constituirnos como una empresa comprometida con la comunidad y el turismo de 
+                la región como mejor opción en ventas de comida, bebidas y productos lácteos; dentro del 
+                segmento del mercado de consumidores de clase media  y como lideres en cuanto a calidad, 
+                precio y nivel de servicio.</p>
+
+            </div>
+           
+        </div>
+    
+    </section>
+</section>
+
+<!--Footer-->
+    <section class="footer">
+      <hr>
+  <h4>"EL QUESITO"</h4>
+  <hr>
+
+  <div class="footer-section footer-social">
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-youtube"></i>
+    <i class="fa fa-google-plus"></i>
+    <i class="fa fa-pinterest"></i>
+  </div>
+
+  <div class="footer-section">
+    <p><i class="fa fa-clock-o"></i> Horario de Atención: 6:30 AM - 8:00 PM</p>
+    <p><i class="fa fa-phone"></i> Llámanos al 2713-0547</p>
+  </div>
+
+  <div class="footer-section footer-contact">
+    <p><i class="fa fa-envelope"></i> info@elquesito.com</p>
+    <p><i class="fa fa-map-marker"></i> De asoganor 1 cuadra al norte, Estelí, Nicaragua.</p>
+  </div>
+
+  <div class="footer-bottom">
+    <p>COPYRIGHT © 2025 | CAFETÍN Y LÁCTEOS EL QUESITO<br>KUNTS STUDIOS</p>
+  </div>
+</section>
+   
+<script>
+  const menu = document.querySelector('.nav-links');
+  const openIcon = document.querySelector('.fa-bars');
+  const closeIcon = document.querySelector('.fa-times');
+
+  openIcon.onclick = () => {
+    menu.classList.add('active');
+  };
+
+  closeIcon.onclick = () => {
+    menu.classList.remove('active');
+  };
+</script>
+<script>
+window.addEventListener('scroll', function() {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+</script>
+    
+    
+  
+    
+</body>
+</html>

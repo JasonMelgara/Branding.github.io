@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria</title>
+    <link rel="stylesheet" href="/css/styleGaleria.css">
+<!--Fuentes-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,600;0,700;1,700&display=swap" rel="stylesheet">
+<!--Iconos-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="/img/quesito-removebg-preview.png"></a> 
+            <div class="nav-links">
+                <i class="fa fa-times" onclick="hideMenu()"></i> <!--necesita java-->
+                <ul>
+                    <li><a href="/html/index.html">INICIO</a></li>
+                    <li><a href="/html/nosotros.html">NOSOTROS</a></li>
+                    <li><a href="">GALERIA</a></li>
+                    <li><a href="/html/blog.html">BLOG</a></li>
+                    <li><a href="/html/reseñas.html">RESEÑAS</a></li>
+                    <li><a href="/html/contacto.html">CONTACTO</a></li>
+                    <li><a href="/html/curso.html">CURSO</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i> <!--necesita java tambien-->
+
+        </nav>
+    <div class="cuadro-texto">
+        <h1>Galería</h1>
+        <p>Bienvenidos a nuestra galería de fotos, un recorrido visual por los momentos, sabores y
+        recuerdos que han marcado la historia de El Quesito.</p>     
+    </div>
+
+    </section>
+    
+    <section class="carrusel">
+        
+        <div class="carrusel-contenido">
+    <h1 class="carrusel-titulo">El Quesito #1</h1>
+
+  <div class="carrusel-container">
+    <div class="carrusel-track" id="carrusel-track-1">
+      <div class="carrusel-item"><img src="/img/Galeria 1.jpeg" class="carrusel-img" alt="Imagen 1"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 2.jpeg" class="carrusel-img" alt="Imagen 2"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 3.jpeg" class="carrusel-img" alt="Imagen 3"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 4.jpeg" class="carrusel-img" alt="Imagen 4"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 5.jpeg" class="carrusel-img" alt="Imagen 5"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 6.jpeg" class="carrusel-img" alt="Imagen 6"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 7.jpeg" class="carrusel-img" alt="Imagen 7"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 8.jpeg" class="carrusel-img" alt="Imagen 8"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 9.jpeg" class="carrusel-img" alt="Imagen 9"></div>
+    </div>
+
+    <button class="btn prev" onclick="moverCarrusel(-1, 'carrusel-track-1')">&#10094;</button>
+  <button class="btn next" onclick="moverCarrusel(1, 'carrusel-track-1')">&#10095;</button>
+  </div>
+  <div class="carrusel-dots" id="carrusel-dots-1"></div>
+</section>
+
+<section class="slider-sencillo">
+  <h2 class="slider-titulo">Gastronomía</h2>
+
+  <div class="slider-contenedor">
+    <div class="slider-track" id="sliderTrack">
+      <div class="slider-item"><img src="/img/slider-1.jpeg" alt="Producto 1"></div>
+      <div class="slider-item"><img src="/img/slider-2.jpeg" alt="Producto 2"></div>
+      <div class="slider-item"><img src="/img/slider-3.jpeg" alt="Producto 3"></div>
+      <div class="slider-item"><img src="/img/slider-4.jpeg" alt="Producto 4"></div>
+      <div class="slider-item"><img src="/img/slider-5.jpeg" alt="Producto 5"></div>
+    </div>
+
+    <button class="slider-btn prev" onclick="moverSliderSencillo(-1)">&#10094;</button>
+    <button class="slider-btn next" onclick="moverSliderSencillo(1)">&#10095;</button>
+  </div>
+
+  <div class="slider-dots" id="sliderDots"></div>
+</section>
+
+
+ <section class="carrusel">
+        
+        <div class="carrusel-contenido">
+    <h1 class="carrusel-titulo">El Quesito #2</h1>
+
+  <div class="carrusel-container">
+    <div class="carrusel-track" id="carrusel-track-2">
+      <div class="carrusel-item"><img src="/img/Galeria 10.jpeg" class="carrusel-img" alt="Imagen 1"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 11.jpeg" class="carrusel-img" alt="Imagen 2"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 13.jpeg" class="carrusel-img" alt="Imagen 4"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 14.jpeg" class="carrusel-img" alt="Imagen 5"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 15.jpeg" class="carrusel-img" alt="Imagen 6"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 16.jpeg" class="carrusel-img" alt="Imagen 7"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 17.jpeg" class="carrusel-img" alt="Imagen 8"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 18.jpeg" class="carrusel-img" alt="Imagen 9"></div>
+      <div class="carrusel-item"><img src="/img/Galeria 19.jpeg" class="carrusel-img" alt="Imagen 10"></div>
+    </div>
+
+     <button class="btn prev" onclick="moverCarrusel(-1, 'carrusel-track-2')">&#10094;</button>
+  <button class="btn next" onclick="moverCarrusel(1, 'carrusel-track-2')">&#10095;</button>
+  </div>
+  <div class="carrusel-dots" id="carrusel-dots-2"></div>
+</section>
+
+<!--Footer-->
+         <section class="footer">
+          <hr>
+  <h4>"EL QUESITO"</h4>
+  <hr>
+
+  <div class="footer-section footer-social">
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-youtube"></i>
+    <i class="fa fa-google-plus"></i>
+    <i class="fa fa-pinterest"></i>
+  </div>
+
+  <div class="footer-section">
+    <p><i class="fa fa-clock-o"></i> Horario de Atención: 6:30 AM - 8:00 PM</p>
+    <p><i class="fa fa-phone"></i> Llámanos al 2713-0547</p>
+  </div>
+
+  <div class="footer-section footer-contact">
+    <p><i class="fa fa-envelope"></i> info@elquesito.com</p>
+    <p><i class="fa fa-map-marker"></i> De asoganor 1 cuadra al norte, Estelí, Nicaragua.</p>
+  </div>
+
+  <div class="footer-bottom">
+    <p>COPYRIGHT © 2025 | CAFETÍN Y LÁCTEOS EL QUESITO<br>KUNTS STUDIOS</p>
+  </div>
+</section>
+   
+
+
+  <script>
+  function iniciarCarrusel(carrusel) {
+  const track = carrusel.querySelector('.carrusel-track');
+  const items = carrusel.querySelectorAll('.carrusel-item');
+  const prevBtn = carrusel.querySelector('.prev');
+  const nextBtn = carrusel.querySelector('.next');
+  let currentIndex = 0;
+  let visibleItems = getVisibleItems();
+
+  // Crear contenedor de dots
+  const dotsContainer = document.createElement('div');
+  dotsContainer.classList.add('carrusel-dots');
+  carrusel.appendChild(dotsContainer);
+
+  const totalBlocks = Math.ceil(items.length / visibleItems);
+
+  for (let i = 0; i < totalBlocks; i++) {
+    const dot = document.createElement('span');
+    dot.classList.add('dot');
+    dot.addEventListener('click', () => {
+      currentIndex = i * getVisibleItems();
+      moverCarrusel();
+    });
+    dotsContainer.appendChild(dot);
+  }
+
+  function getVisibleItems() {
+    if (window.innerWidth < 600) return 1;
+    if (window.innerWidth < 900) return 2;
+    return 3;
+  }
+
+  function moverCarrusel(direccion = 0) {
+    visibleItems = getVisibleItems();
+    const maxIndex = items.length - visibleItems;
+
+    if (direccion !== 0) {
+      currentIndex += direccion;
+      if (currentIndex < 0) currentIndex = 0;
+      if (currentIndex > maxIndex) currentIndex = maxIndex;
+    }
+
+    const itemStyle = window.getComputedStyle(items[0]);
+    const marginLeft = parseFloat(itemStyle.marginLeft);
+    const marginRight = parseFloat(itemStyle.marginRight);
+    const itemWidth = items[0].offsetWidth + marginLeft + marginRight;
+    const desplazamiento = currentIndex * itemWidth;
+
+    track.style.transform = `translateX(-${desplazamiento}px)`;
+    actualizarDots();
+  }
+
+  function actualizarDots() {
+    const dots = dotsContainer.querySelectorAll('.dot');
+    dots.forEach(dot => dot.classList.remove('activo'));
+    const dotIndex = Math.floor(currentIndex / visibleItems);
+    if (dots[dotIndex]) dots[dotIndex].classList.add('activo');
+  }
+
+  prevBtn.addEventListener('click', () => {
+    moverCarrusel(-1);
+  });
+
+  nextBtn.addEventListener('click', () => {
+    moverCarrusel(1);
+  });
+
+  window.addEventListener('resize', () => moverCarrusel(0));
+
+  moverCarrusel(0);
+}
+
+// Inicializar todos los carruseles
+document.querySelectorAll('.carrusel').forEach(iniciarCarrusel);
+</script>
+
+<script>
+  let sliderIndex = 0;
+
+  const track = document.getElementById('sliderTrack');
+  const slides = track.children;
+  const dotsContainer = document.getElementById('sliderDots');
+
+  function actualizarSlider() {
+    const slideWidth = slides[0].offsetWidth;
+    track.style.transform = `translateX(-${sliderIndex * slideWidth}px)`;
+
+    // Actualizar dots
+    const dots = document.querySelectorAll('#sliderDots .dot');
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === sliderIndex);
+    });
+  }
+
+  function moverSliderSencillo(direccion) {
+    sliderIndex += direccion;
+    if (sliderIndex < 0) sliderIndex = slides.length - 1;
+    if (sliderIndex >= slides.length) sliderIndex = 0;
+    actualizarSlider();
+  }
+
+  // Crear dots dinámicamente
+  function crearDots() {
+    for (let i = 0; i < slides.length; i++) {
+      const dot = document.createElement('span');
+      dot.classList.add('dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => {
+        sliderIndex = i;
+        actualizarSlider();
+      });
+      dotsContainer.appendChild(dot);
+    }
+  }
+
+  window.addEventListener('load', () => {
+    crearDots();
+    actualizarSlider();
+  });
+
+  window.addEventListener('resize', actualizarSlider);
+</script>
+    
+<script>
+  const menu = document.querySelector('.nav-links');
+  const openIcon = document.querySelector('.fa-bars');
+  const closeIcon = document.querySelector('.fa-times');
+
+  openIcon.onclick = () => {
+    menu.classList.add('active');
+  };
+
+  closeIcon.onclick = () => {
+    menu.classList.remove('active');
+  };
+</script>
+<script>
+window.addEventListener('scroll', function() {
+  const nav = document.querySelector('nav');
+  if (window.scrollY > 50) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+});
+</script>
+</body>
+</html>

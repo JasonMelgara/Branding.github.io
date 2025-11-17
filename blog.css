@@ -1,0 +1,598 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+body {
+  margin: 0;
+ background-color: #1e1e1e;
+  color: #1e1e1e;
+  font-family: 'Lato', sans-serif;
+}
+/*HEADER Y BARRA DE NAVEGACION*/
+.header{
+     padding-top: 120px; 
+    min-height: 100vh;
+     width: 100%;
+    background-image: linear-gradient(rgba(23, 25, 35, 0.7)), url(../img/FondoBlog.jpeg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav {
+  position: fixed;              /* Mantiene la barra visible al hacer scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.2rem 6%;
+  z-index: 1000;
+  backdrop-filter: blur(12px);  /* Efecto glass */
+  background: rgba(255, 255, 255, 0.05); /* Transparente con leve opacidad */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Cuando haces scroll, la barra se vuelve un poco más sólida */
+nav.scrolled {
+  background: rgba(30, 30, 30, 0.8);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  backdrop-filter: blur(16px);
+}
+
+nav img {
+  width: 80px;
+  filter: invert(1);
+}
+
+.nav-links {
+  flex: 1;
+  text-align: right;
+}
+
+.nav-links ul {
+  list-style: none;
+}
+
+.nav-links ul li {
+  display: inline-block;
+  padding: 8px 16px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.nav-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+  font-family: 'Lato', sans-serif;
+}
+
+.nav-links ul li::after {
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: #fff;
+  display: block;
+  margin: 4px auto 0;
+  transition: width 0.4s ease;
+  border-radius: 2px;
+}
+
+.nav-links ul li:hover::after {
+  width: 100%;
+}
+
+.nav-links ul li:hover a {
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(224, 180, 122, 0.099);
+  transform: scale(1.1);
+  font-weight: 600;
+  font-size: 16px;
+}
+nav .fa{
+    display: none;}
+
+    /*TEXTO BLOG*/
+
+.cuadro-texto{
+
+    width: 100%;
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: left; 
+  background: rgba(255, 255, 255, 0.05); /* Fondo sutil si está sobre una imagen */
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(2px); /* efecto glass si es sobre imagen */
+  color: #fff;
+}
+.cuadro-texto h1{
+    font-size: 48px;
+  font-style: italic;
+  color: #fff;
+  margin-bottom: 20px;
+  border-left: 5px solid #fff;
+  padding-left: 15px;
+  font-family: 'Playfair Display', serif;
+  
+}
+.cuadro-texto p{
+   font-size: 20px;
+  line-height: 1.8; 
+  margin: 0;
+  padding-left: 10px;
+  color: #fff; 
+  text-align: justify;
+}
+
+/* DIA DE LAS MADRES*/
+.Dia-madres{
+      width: 100%;
+  max-width: 900px;
+  margin: auto;
+  padding: 100px 20px 60px;
+  text-align: justify;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.Dia-madres h1{
+  font-size: 48px;
+  color: #1e1e1e;
+  margin-bottom: 20px;
+  border-left: 5px solid #1e1e1e;
+  padding-left: 15px;
+}
+.Dia-madres video {
+  width: 100%;
+  max-height: 500px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  object-fit: cover; /* Ajusta cómo se recorta el video si tiene proporciones diferentes */
+  display: block;
+}
+.Dia-madres hr {
+  width: 80px;
+  height: 4px;
+  background: #e0b47a;
+  border: none;
+  margin: 30px auto 0;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+.Dia-madres:hover hr {
+  width: 150px; /* efecto sutil al pasar el mouse */
+}
+.extra{
+    display: none;
+}
+.Original p{
+    display: inline;
+    color: #4a3c2f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+.extra p{
+    display: inline;
+    color: #4a3c2f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+input[type="checkbox"] {
+    height: 2em;
+    display: block;
+    appearance: none;
+}
+
+label {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+    border: 1px solid #000;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;  
+}
+label:hover{
+    border: 1px solid #7a4e2d;
+    color: #fff;
+    border: 1px solid #fff;
+    background: #7a4e2d;
+    transition: 0.5s;
+    
+}
+
+label::before {
+    content: 'Leer mas';
+}
+
+input[type="checkbox"]:checked ~ label::before{
+    content: 'Leer menos';
+}
+
+.dots:has(~ input[type="checkbox"]:checked){
+    display: none;
+}
+.extra:has(~ input[type="checkbox"]:checked){
+    display: inline;
+}
+.card-madres {
+  background: linear-gradient(135deg,  #f4f4f4,  #ffff);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-madres:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/*Un dia Cotidiano en el Quesito*/
+
+.Dia-cotidiano{
+      width: 100%;
+  max-width: 900px;
+  margin: auto;
+  padding: 100px 20px 60px;
+  text-align: justify;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.Dia-cotidiano h1{
+  font-size: 48px;
+  color: #1e1e1e;
+  margin-bottom: 20px;
+  border-left: 5px solid #1e1e1e;
+  padding-left: 15px;
+}
+.Dia-cotidiano video {
+  width: 100%;
+  max-height: 500px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  object-fit: cover; /* Ajusta cómo se recorta el video si tiene proporciones diferentes */
+  display: block;
+}
+.Dia-cotidiano hr {
+  width: 80px;
+  height: 4px;
+  background: #e0b47a;
+  border: none;
+  margin: 30px auto 0;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+.Dia-cotidiano:hover hr {
+  width: 150px; /* efecto sutil al pasar el mouse */
+}
+.extra{
+    display: none;
+}
+.Original p{
+    display: inline;
+    color: #4a3c2f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+.extra p{
+    display: inline;
+    color: #4a3c2f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+input[type="checkbox"] {
+    height: 2em;
+    display: block;
+    appearance: none;
+}
+
+label {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+    border: 1px solid #000;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;  
+}
+label:hover{
+    border: 1px solid #7a4e2d;
+    color: #fff;
+    border: 1px solid #fff;
+    background: #7a4e2d;
+    transition: 0.5s;
+    
+}
+
+label::before {
+    content: 'Leer mas';
+}
+
+input[type="checkbox"]:checked ~ label::before{
+    content: 'Leer menos';
+}
+
+.dots:has(~ input[type="checkbox"]:checked){
+    display: none;
+}
+.extra:has(~ input[type="checkbox"]:checked){
+    display: inline;
+}
+.card-cotidiano {
+  background: linear-gradient(135deg,  #f4f4f4,  #ffff);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-cotidiano:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/*LLEVA NUESTROS PRODUCTOS*/
+
+.Nuestros-productos{
+      width: 100%;
+  max-width: 900px;
+  margin: auto;
+  padding: 100px 20px 60px;
+  text-align: justify;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.Nuestros-productos h1{
+  font-size: 48px;
+  color: #1e1e1e;
+  margin-bottom: 20px;
+  border-left: 5px solid #1e1e1e;
+  padding-left: 15px;
+}
+.Nuestros-productos h2{
+  font-size: 20px;
+  color: #1e1e1e;
+  margin-bottom: 20px;
+  padding-left: 15px;
+}
+
+.Nuestros-productos video {
+  width: 100%;
+  max-height: 500px;
+  border-radius: 12px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  object-fit: cover; /* Ajusta cómo se recorta el video si tiene proporciones diferentes */
+  display: block;
+}
+.Nuestros-productos hr {
+  width: 80px;
+  height: 4px;
+  background: #e0b47a;
+  border: none;
+  margin: 30px auto 0;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+.Nuestros-productos:hover hr {
+  width: 150px; /* efecto sutil al pasar el mouse */
+}
+.extra{
+    display: none;
+}
+.Original p{
+    display: inline;
+    color: #4a3c2f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+.extra p{
+    display: inline;
+    color: #4a3c2f;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+input[type="checkbox"] {
+    height: 2em;
+    display: block;
+    appearance: none;
+}
+
+label {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+    border: 1px solid #000;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;  
+}
+label:hover{
+    border: 1px solid #7a4e2d;
+    color: #fff;
+    border: 1px solid #fff;
+    background: #7a4e2d;
+    transition: 0.5s;
+    
+}
+
+label::before {
+    content: 'Leer mas';
+}
+
+input[type="checkbox"]:checked ~ label::before{
+    content: 'Leer menos';
+}
+
+.dots:has(~ input[type="checkbox"]:checked){
+    display: none;
+}
+.extra:has(~ input[type="checkbox"]:checked){
+    display: inline;
+}
+.card-productos {
+  background: linear-gradient(135deg,  #f4f4f4,  #ffff);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-productos:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/*FOOTER*/
+.footer {
+  background: #292929; /* negro suave */
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+}
+.footer h4 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+.footer-section {
+  margin-bottom: 25px;
+}
+
+/* Íconos sociales */
+.footer-social .fa {
+  font-size: 22px;
+  margin: 0 12px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social .fa:hover {
+  color: #f2d3b0;
+  transform: scale(1.2);
+}
+
+/* Información y contacto */
+.footer p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 6px 0;
+}
+
+.footer-contact i {
+  margin-right: 6px;
+  color: #f2d3b0;
+}
+
+/* Separador */
+.footer hr {
+  width: 60px;
+  height: 3px;
+  background: #ffffff;
+  border: none;
+  margin: 16px auto;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+.footer:hover hr {
+  width: 130px;
+}
+
+/* Parte inferior */
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+/* ===============================
+   MEDIA QUERIES PARA RESPONSIVE
+   =============================== */
+
+@media (max-width: 768px) {
+  /* NAV */
+  nav {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .nav-links {
+    display: none;
+    text-align: center;
+    width: 100%;
+  }
+
+  nav .fa {
+    display: block;
+    color: #fff;
+    font-size: 24px;
+    margin: 10px;
+    cursor: pointer;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .nav-links ul li {
+    display: block;
+    margin: 15px 0;
+  }
+
+  .nav-links.active {
+    display: block;
+    background: rgba(0, 0, 0, 0.85);
+    position: absolute;
+    top: 60px;
+    width: 100%;
+    left: 0;
+    z-index: 999;
+    padding: 20px 0;
+  }
+    .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-section p {
+    font-size: 13px;
+  }
+
+  .footer-social .fa {
+    font-size: 20px;
+    margin: 0 10px;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,1022 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: #fff;
+  line-height: 1.6;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.3rem 6%;
+  background: rgba(30, 30, 30, 0.8);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+}
+
+nav img {
+  width: 80px;
+  filter: invert(1);
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #e0b47a;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+ padding: calc(var(--header-height, 120px) + 24px) 10% 60px;
+}
+section.info-block {
+  background-color: #1e1e1e;
+  padding: 30px;
+  margin: 30px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 1000px;
+}
+
+section.info-block:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+
+/* TITULOS */
+h2 {
+  text-align: left;
+  margin-bottom: 20px;
+  color: #e0b47a;
+}
+.bienvenida h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+ hr {
+  width: 80px;
+  height: 4px;
+  background: #e0b47a;
+  border: none;
+  margin: 30px auto 0;
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+.descripcion:hover hr {
+  width: 150px; /* efecto sutil al pasar el mouse */
+}
+.aprendizajes:hover hr {
+  width: 150px; /* efecto sutil al pasar el mouse */
+}
+.resumen:hover hr {
+  width: 150px; /* efecto sutil al pasar el mouse */
+}
+
+
+section {
+  margin-bottom: 60px;
+}
+
+/* --- SLIDER --- */
+.slider {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+.slides img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 15px;
+}
+
+/* --- PUNTOS DEL SLIDER --- */
+.slider-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.slider-dots .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  transition: background-color 0.3s, transform 0.3s;
+  cursor: pointer;
+}
+
+.slider-dots .dot.active {
+  background-color: #e0b47a;
+  transform: scale(1.3);
+}
+
+/* IMPARTIDORES */
+.impartidores {
+  text-align: left;
+  margin-bottom: 60px;
+}
+
+.impartidores h2 {
+  margin-bottom: 20px;
+  color: #e0b47a;
+}
+
+/* GRID ADAPTABLE */
+.impartidores-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas fijas en pantallas grandes */
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .impartidores-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas en pantallas medianas */
+  }
+}
+
+@media (max-width: 600px) {
+  .impartidores-grid {
+    grid-template-columns: 1fr; /* 1 columna en móviles */
+  }
+}
+
+.card {
+  background: #2a2a2a;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  object-fit: cover;
+  height: 220px;
+}
+
+.card h3 {
+  margin: 5px 0;
+  color: #fff;
+}
+
+.card p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+
+/* --- SECCIÓN DE MÓDULOS --- */
+.modulos-curso {
+  text-align: center;
+  margin: 60px auto;
+  padding: 40px 20px;
+  max-width: 800px;
+  background-color: #2a2a2a;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.modulos-curso h2 {
+  color: #e0b47a;
+  margin-bottom: 40px;
+  font-size: 36px;
+  text-align: center;
+
+}
+
+/* --- CONTENEDOR DE PROGRESO --- */
+.progress-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 600px;
+}
+
+/* --- LÍNEA DE CONEXIÓN --- */
+.progress-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: #555;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+/* --- CÍRCULOS DE MÓDULOS --- */
+.modulo {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 3px solid #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+
+.modulo.active {
+  background-color: #e0b47a;
+  border-color: #e0b47a;
+  color: #1e1e1e;
+  transform: scale(1.1);
+}
+
+.modulo:hover {
+  background-color: #e0b47a;
+  color: #1e1e1e;
+  transform: scale(1.1);
+}
+/* --- MODAL GENERAL --- */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 50000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* --- CONTENIDO DEL MODAL --- */
+.modal-content {
+  background-color: #2a2a2a;
+  color: #fff;
+  margin: 5% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 800px;
+  position: relative;
+  z-index: 50001;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+/* --- BOTÓN DE CIERRE --- */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #e0b47a;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  color: #fff;
+}
+
+/* --- BOTONES GENERALES --- */
+button {
+  background-color: #e0b47a;
+  color: #1e1e1e;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+  
+}
+#leerMasBtn {
+  margin-bottom: 30px !important;
+}
+#descargarPdfBtn {
+  margin-top: 30px;
+  margin-bottom: 30px !important;
+}
+#iniciarQuizBtn {
+  margin-bottom: 30px !important;
+}
+button:hover {
+  background-color: #c99a63;
+}
+
+/* --- SUBIR TAREA --- */
+.subir-tarea {
+  margin-top: 30px;
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.subir-tarea h3 {
+  color: #e0b47a;
+  margin-bottom: 10px;
+}
+
+#archivoNombre {
+  font-size: 14px;
+  margin: 10px 0;
+  color: #bbb;
+}
+
+/* --- COMENTARIO DE TAREA --- */
+.comentario-tarea {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.comentario-tarea label {
+  font-size: 14px;
+  color: #e0b47a;
+  margin-bottom: 5px;
+}
+
+.comentario-tarea textarea {
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 8px;
+  padding: 10px;
+  resize: none;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.comentario-tarea textarea:focus {
+  border-color: #e0b47a;
+  outline: none;
+}
+
+/* --- QUIZ --- */
+.quiz-start {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.quiz-start button {
+  padding: 10px 18px;
+  background: #000;
+  color: #fff;
+  border-radius: 8px;
+  border: 2px solid #e0b47a;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Opcional: centrar también el título del quiz */
+#quizContainer h3 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.quiz-container, .quiz-result {
+  background: #2a2a2a;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.opcion-btn {
+  display: block;
+  width: 100%;
+  background: #444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  margin: 8px 0;
+  padding: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.opcion-btn:hover {
+  background: #666;
+}
+
+.opcion-btn.correcta {
+  background: #28a745;
+}
+
+.opcion-btn.incorrecta {
+  background: #dc3545;
+}
+
+#quizSiguienteBtn, #iniciarQuizBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #e0b47a;
+  border: none;
+  color: #000;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#quizSiguienteBtn:hover, #iniciarQuizBtn:hover {
+  background: #fff;
+}
+
+#estrellas {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+/* --- MAPA DE PROGRESO DEL CURSO --- */
+.mapa-progreso {
+  margin-top: 80px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+}
+
+.mapa-progreso h2 {
+  color: #e0b47a;
+  margin-bottom: 40px;
+  font-size: 2rem;
+  text-shadow: 0 0 10px rgba(224,180,122,0.6);
+  text-align: center !important;
+  width: 100%;
+  margin-left: 0 !important;
+}
+
+/* Contenedor principal con efecto glass */
+.camino {
+  position: relative;
+  width: 80%;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 100px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.15);
+  overflow: hidden;
+}
+
+/* Línea vertical base */
+.camino::before {
+  content: "";
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: calc(100% - 160px);
+  background: linear-gradient(to bottom, #e0b47a, #ffdd88, #e0b47a);
+  opacity: 0.5;
+  z-index: 0;
+  border-radius: 4px;
+}
+
+/* === ✨ Destello animado que recorre el camino === */
+.camino::after {
+  content: "";
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff8d6 0%, #ffd76a 40%, transparent 80%);
+  filter: blur(2px);
+  animation: recorrerCamino 6s linear infinite;
+  z-index: 1;
+}
+
+@keyframes recorrerCamino {
+  0% {
+    top: 80px;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    top: calc(50% + 20px);
+    opacity: 0.9;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    top: calc(100% - 100px);
+    opacity: 0;
+  }
+}
+
+/* --- Módulos en zig-zag --- */
+.modulo-camino {
+  position: relative;
+  background: rgba(42, 42, 42, 0.8);
+  padding: 20px;
+  border-radius: 20px;
+  width: 250px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: transform 0.4s ease, background 0.4s ease;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.modulo-camino:nth-of-type(odd) {
+  align-self: flex-start;
+  margin-left: 10%;
+}
+
+.modulo-camino:nth-of-type(even) {
+  align-self: flex-end;
+  margin-right: 10%;
+}
+
+/* Círculo del módulo */
+.circulo-modulo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e0b47a, #fce7b2);
+  color: #000;
+  font-weight: bold;
+  font-size: 1.6rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+  z-index: 3;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 0 10px rgba(224,180,122,0.8);
+}
+
+/* Estrellas */
+.estrella-modulo {
+  font-size: 1.3rem;
+  color: #ffd700;
+  margin-bottom: 8px;
+  min-height: 1.3em;
+  z-index: 3;
+}
+
+/* Título del módulo */
+.modulo-camino p {
+  color: #eee;
+  margin-top: 8px;
+  font-size: 0.95rem;
+}
+
+/* Hover */
+.modulo-camino:hover {
+  transform: scale(1.07);
+  background: rgba(60, 60, 60, 0.9);
+  box-shadow: 0 0 20px rgba(224,180,122,0.3);
+}
+
+/* Efecto para módulos completados */
+.circulo-modulo.completado {
+  background: radial-gradient(circle, #ffd700 0%, #ffeb8a 60%, #e0b47a 100%);
+  color: #000;
+  box-shadow: 0 0 25px #ffd700, 0 0 50px rgba(255,215,0,0.4);
+  animation: glowPulse 2s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px #ffd700, 0 0 40px rgba(255,215,0,0.3);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 30px #fff6a9, 0 0 60px rgba(255,255,200,0.5);
+    transform: scale(1.1);
+  }
+}
+
+/* Efecto de conexión al pasar el mouse */
+.modulo-camino::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #e0b47a, transparent);
+  transition: width 1s ease;
+  z-index: -1;
+}
+.modulo-camino:hover::after {
+  width: 120px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .modulo-camino,
+  .modulo-camino:nth-of-type(odd),
+  .modulo-camino:nth-of-type(even) {
+    align-self: center;
+    margin: 0;
+  }
+
+  .camino {
+    width: 95%;
+    gap: 70px;
+    padding: 30px 10px;
+  }
+
+  .camino::before {
+    height: calc(100% - 100px);
+  }
+
+  .camino::after {
+    height: 25px;
+  }
+}
+
+
+/* ===== HEADER DEL CURSO (ocupando el espacio del nav, fijo en top:0) ===== */
+.curso-header {
+  position: fixed;
+  top: 0;                 /* pegado al borde superior de la ventana */
+  left: 0;
+  right: 0;
+   height: 120px;          /* altura del header — ajusta si quieres más/menos */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 6%;
+  z-index: 1400;
+  background: rgba(20,20,20,0.45);        /* fondo translúcido */
+  backdrop-filter: blur(8px);             /* glass effect */
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);              /* prueba con 76px, luego ajustas si quieres más o menos */
+  
+  
+}
+
+/* Ajustes para los contenedores izquierdo/centro/derecho */
+.curso-header-left, .curso-header-right { flex: 1; display:flex; align-items:center; }
+.curso-header-center { flex: 0 0 auto; display:flex; align-items:center; justify-content:center; }
+
+/* Botón volver */
+.btn-back {
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(224,180,122,0.9);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+.btn-back:hover { background: rgba(224,180,122,0.10); }
+
+/* SVG circle */
+.progress-circle-wrapper { display:flex; flex-direction:column; align-items:center; justify-content: center; margin: 0; }
+.progress-label { font-size: 13px; color: #ddd; font-weight:600; }
+.progress-circle { width: 92px; height: 92px; display:block; }
+.circle-text {
+  dominant-baseline: middle;
+  transform: translateY(1px);  /* ajusta 0-2px si hace falta */
+    fill: #fff;              /* ← color del texto dentro del círculo */
+  font-size: 18px;         /* tamaño (ajustable) */
+  font-weight: 600; 
+}
+
+/* fondo del círculo y relleno (ya definidos) */
+.circle-bg { stroke: rgba(255, 253, 253, 0.06); }
+.circle-fill { transition: stroke-dashoffset 700ms cubic-bezier(.2,.9,.2,1); }
+.ci
+ 
+/* Cuando esté completo (100%) */
+.progress-completo .circle-fill { animation: pulseComplete 1.6s infinite ease-in-out; }
+@keyframes pulseComplete { 0%{transform:scale(1);}50%{transform:scale(1.03);}100%{transform:scale(1);} }
+
+/* HIDING: aseguramos que header no deje espacio extraño arriba en algunos navegadores */
+html, body { scroll-behavior: smooth; }
+
+/* Clase que se añadirá al contenedor principal (para dejar espacio para el header) */
+.content-offset {
+ padding-top: calc(var(--header-height, 120px) + 18px); /* deja un poco de separación */
+}
+
+/* Responsive: reducir altura en móviles */
+@media (max-width: 768px) {
+  .curso-header { height: 72px; padding: 8px 5%; }
+  .progress-circle { width: 78px; height: 78px; }
+  .content-offset { padding-top: calc(var(--header-height, 72px) + 8px); }
+}
+
+/* CHATBOT */
+
+/* CONTENEDOR GENERAL */
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 5000;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ICONO (AVATAR DEL BOT) */
+.chatbot-icon {
+  position: relative;
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: visible;
+  transition: transform 0.3s ease;
+}
+
+.chatbot-icon:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGEN DEL BOT COMO ICONO */
+.chatbot-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BURBUJA DE TEXTO */
+.chatbot-bubble {
+  position: absolute;
+  top: -40px;
+  left: -20px;
+  background: #fff3cd;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 15px;
+  border: 2px solid #ffcc80;
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Animación suave tipo flotante */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* CAJA DE CHAT */
+.chatbot-box {
+  display: none;
+  flex-direction: column;
+  width: 320px;
+  height: 420px;
+  background: #fff;
+  border: 2px solid #ffcc80;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  position: absolute;
+  bottom: 120px;
+  right: 0;
+  overflow: hidden;
+  color: #333;
+}
+
+/* CABECERA */
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffcc80;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.bot-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* CONTENIDO DEL CHAT */
+.chat-content {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  
+}
+
+/* ENTRADA DE TEXTO */
+.chat-input {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  background-color: #ffcc80;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.chat-input button:hover {
+  background-color: #f4b942;
+}
+
+/* === CHAT DEL PROFESOR === */
+.teacherchat-container {
+  position: fixed;
+  bottom: 20px;
+  left: 20px; /* 🟡 lado opuesto al chatbot */
+  z-index: 5000;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Ícono del profesor */
+.teacherchat-icon {
+  position: relative;
+  cursor: pointer;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: visible;
+  transition: transform 0.3s ease;
+}
+
+.teacherchat-icon:hover {
+  transform: scale(1.05);
+}
+
+.teacherchat-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Burbuja flotante */
+.teacherchat-bubble {
+  position: absolute;
+  top: -40px;
+  right: -20px;
+  background: #e0b47a;
+  color: #1e1e1e;
+  padding: 8px 12px;
+  border-radius: 15px;
+  border: 2px solid #fff3cd;
+  font-size: 14px;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  animation: floatTeacher 3s ease-in-out infinite;
+}
+
+@keyframes floatTeacher {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Caja del chat */
+.teacherchat-box {
+  display: none;
+  flex-direction: column;
+  width: 320px;
+  height: 420px;
+  background: #fff;
+  border: 2px solid #e0b47a;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  position: absolute;
+  bottom: 120px;
+  left: 0;
+  overflow: hidden;
+  color: #333;
+}
+
+/* Cabecera */
+.teacherchat-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #e0b47a;
+  padding: 10px;
+  font-weight: bold;
+  color: #1e1e1e;
+}
+
+.teacher-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Contenido */
+.teacherchat-content {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+/* Input */
+.teacherchat-input {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.teacherchat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.teacherchat-input button {
+  background-color: #e0b47a;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.teacherchat-input button:hover {
+  background-color: #d0a45f;
+}
+
+/* ✨ Parpadeo suave del módulo al abrir desde el mapa */
+.highlight-modulo {
+  animation: moduloFlash 1.2s ease-out;
+}
+
+@keyframes moduloFlash {
+  0%   { box-shadow: 0 0 0px #ffd700; transform: scale(1); }
+  30%  { box-shadow: 0 0 18px #ffd700; transform: scale(1.18); }
+  60%  { box-shadow: 0 0 28px #ffeaa0; transform: scale(1.05); }
+  100% { box-shadow: 0 0 0px #ffd700; transform: scale(1); }
+}

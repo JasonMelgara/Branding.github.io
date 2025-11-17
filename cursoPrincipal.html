@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Principal del curso</title>
+    <link rel="stylesheet" href="/css/cursoPrincipal.css">
+    <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    
+  <!-- NAVBAR -->
+ 
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenidoCurso"></main>
+
+  <!-- Scripts -->
+  <script src="/js/cursoPrincipal.js"></script>
+  <script src="/js/modulos.js"></script>
+
+  <!-- CHATBOT (mismo diseño que en curso.html) -->
+<div class="chatbot-container">
+  <!-- Ícono flotante -->
+  <div class="chatbot-icon" onclick="toggleChat()">
+    <img src="/img/Personaje_quesito.png" alt="Chef Bot" class="chatbot-avatar">
+    <div class="chatbot-bubble">¡Hola! 👋</div>
+  </div>
+
+  <!-- Ventana del chat -->
+  <div class="chatbot-box" id="chatbox">
+    <div class="chat-header">
+      <img src="/img/Personaje_quesito.png" alt="Chef Bot" class="bot-avatar">
+      <span>Asistente Virtual</span>
+    </div>
+
+    <div class="chat-content" id="chat-content">
+      <p><strong>Bot:</strong> ¡Hola! ¿En qué puedo ayudarte hoy?</p>
+    </div>
+
+    <div class="chat-input">
+      <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+      <button onclick="sendMessage()">Enviar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Script del bot -->
+<script src="/js/chatbot.js"></script>
+
+<!-- CHAT DEL PROFESOR -->
+<div class="teacherchat-container">
+  <!-- Ícono flotante -->
+  <div class="teacherchat-icon" onclick="toggleTeacherChat()">
+    <img src="/img/women.png" alt="Profesor" class="teacherchat-avatar">
+    <div class="teacherchat-bubble">¿Dudas? 📚</div>
+  </div>
+
+  <!-- Ventana del chat -->
+  <div class="teacherchat-box" id="teacherchatbox">
+    <div class="teacherchat-header">
+      <img src="/img/women.png" alt="Profesor" class="teacher-avatar">
+      <span>Profesor del curso</span>
+    </div>
+
+    <div class="teacherchat-content" id="teacherchat-content">
+      <p><strong>Profesora:</strong> ¡Hola! Puedes escribirme tus dudas y te responderé pronto.</p>
+    </div>
+
+    <div class="teacherchat-input">
+      <input type="text" id="teacher-input" placeholder="Escribe tu mensaje...">
+      <button onclick="sendTeacherMessage()">Enviar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Script -->
+<script src="/js/teacherchat.js"></script>
+
+</body>
+</html>
